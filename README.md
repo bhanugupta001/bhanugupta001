@@ -8,11 +8,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.bhanugupta.130.210.41.84.sslip.io/"><img alt="Resume site" src="https://img.shields.io/badge/Resume%20site-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.bhanugupta.130.210.41.84.sslip.io/Bhanu-Gupta-CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download%20CV-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/bhanugupta01/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.credly.com/users/bhanugupta01"><img alt="Credly" src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"></a>
-  <a href="https://www.coursera.org/learner/bhanugupta01"><img alt="Coursera" src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white"></a>
+  <a target="_blank" href="https://www.bhanugupta.130.210.41.84.sslip.io/"><img alt="Resume site" src="https://img.shields.io/badge/Resume%20site-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a target="_blank" href="https://www.bhanugupta.130.210.41.84.sslip.io/Bhanu-Gupta-CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download%20CV-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
+  <a target="_blank" href="https://www.linkedin.com/in/bhanugupta01/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a target="_blank" href="https://www.credly.com/users/bhanugupta01"><img alt="Credly" src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"></a>
+  <a target="_blank" href="https://www.coursera.org/learner/bhanugupta01"><img alt="Coursera" src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white"></a>
 </p>
 
 ## Measured results
