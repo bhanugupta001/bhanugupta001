@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  Web developer across frontend, backend, WordPress and PHP, now leading web and AI automation.<br>
+  Web developer across frontend, backend, WordPress and PHP, now leading web engineering and AI automation.<br>
   Senior Manager, Web Development at <b>University of Design, Innovation &amp; Technology</b>. Open to new roles.
 </p>
 
 <p align="center">
-  <a target="_blank" href="https://www.bhanugupta.130.210.41.84.sslip.io/"><img alt="Resume site" src="https://img.shields.io/badge/Resume%20site-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a target="_blank" href="https://www.bhanugupta.130.210.41.84.sslip.io/Bhanu-Gupta-CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download%20CV-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
+  <a target="_blank" href="https://www.bhanugupta.140.245.14.188.sslip.io/"><img alt="Resume site" src="https://img.shields.io/badge/Resume%20site-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a target="_blank" href="https://www.bhanugupta.140.245.14.188.sslip.io/Bhanu-Gupta-CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download%20CV-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
   <a target="_blank" href="https://www.linkedin.com/in/bhanugupta01/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a target="_blank" href="https://www.credly.com/users/bhanugupta01"><img alt="Credly" src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"></a>
   <a target="_blank" href="https://www.coursera.org/learner/bhanugupta01"><img alt="Coursera" src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white"></a>
@@ -32,6 +32,8 @@
 
 Internal company systems, so no public links. Happy to walk through any of them.
 
+- **Automated WordPress CI/CD & Release Gatekeeper** (UDIT): dual-environment (staging & live) GitHub Actions + SSH/WP-CLI + Kinsta pipeline with feature-branch isolation, PHP linting, high-risk diff detection (core/CRM/Meta CAPI/GTM), cache purging, and HTTP 200 smoke checks.
+- **Self-hosted enterprise RAG & multi-user LLM platform** (Self-Hosted): private, multi-tenant LLM platform on OCI Ampere (ARM64, 4 OCPUs / 24 GB RAM) behind Caddy with Let's Encrypt TLS, isolated Docker bridge networking, local RAG (`nomic-embed-text` + `llama3.2:1b`), RBAC, and approval-gated onboarding — zero external data egress and 2–3.5× ARM64 CPU throughput gain.
 - **Single-template landing page system** (AND Academy): 12 legacy files merged into one codebase driven by centralized metadata, lazy loading and nightly triggers. Page weight down 85–90%.
 - **Ads intelligence hub** (AND Academy): custom Google Ads MCP server so Claude can query campaigns, plus a Google Ads → AWS → Meritto CRM pipeline that maps spend to individual leads.
 - **Admissions real-time dashboard** (AND Academy): CRM → Google Sheets pipeline (Python, cron, webhooks, AWS EC2) with a live dashboard that tells counselors who to call first.
@@ -41,10 +43,10 @@ Internal company systems, so no public links. Happy to walk through any of them.
 
 | When | Role |
 |---|---|
-| Aug 2026 – present | **Senior Manager, Web Development**, University of Design, Innovation & Technology. Took website control in-house within a month, shipped 7 landing pages in a week, built CRM ↔ Notion AI integrations and MCP servers, deployed the Voicebot system. |
-| Aug 2025 – present | **Senior Manager, Web Development**, AND Academy (contractual since Aug 2026). AI-driven marketing and analytics, Meta CAPI, WhatsApp automation, real-time dashboards, UX/UI overhaul. |
+| Aug 2026 – present | **Senior Manager, Web Development**, University of Design, Innovation & Technology. Took website control in-house within a month, engineered an automated WordPress CI/CD pipeline (GitHub Actions + SSH/WP-CLI + Kinsta) and Git diff/risk-monitoring digest, shipped 7 landing pages in a week, built CRM ↔ Notion AI integrations and MCP servers, deployed the Voicebot system. |
+| Aug 2025 – Nov 2026 | **Senior Manager – Web Development**, AND Academy (Transitioned to Contractual Engagement in August 2026). AI-driven marketing and analytics, Meta CAPI, WhatsApp automation, real-time dashboards, UX/UI overhaul. |
 
-Earlier roles and the full CV: [resume site](https://www.bhanugupta.130.210.41.84.sslip.io/) · [LinkedIn](https://www.linkedin.com/in/bhanugupta01/).
+Earlier roles and the full CV: [resume site](https://www.bhanugupta.140.245.14.188.sslip.io/) · [LinkedIn](https://www.linkedin.com/in/bhanugupta01/).
 
 ## Currently
 
